@@ -19,7 +19,7 @@ The project uses **standard Java libraries**—particularly from the `java.util`
 - Java SE (JDK)
 - Visual Studio Code
 - Terminal/Command Line
-- Git for version control
+- Git for version control 
 
 # Useful Websites
 
